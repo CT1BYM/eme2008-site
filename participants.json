@@ -71,7 +71,7 @@
   },
   {
     "callsign": "GW4ZHI",
-    "name": "Bryn ",
+    "name": "Bryn",
     "country": "United Kingdom"
   },
   {
@@ -99,9 +99,14 @@
     "name": "Thomas",
     "country": "United States"
   },
- {
+  {
     "callsign": "CR7BTE",
     "name": "Pedro",
     "country": "Portugal"
+  }
+  {
+    "callsign": "F6DPH",
+    "name": "Philippe",
+    "country": "France"
   }
 ]
